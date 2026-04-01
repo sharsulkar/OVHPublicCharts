@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sample OVH PBI Public Chart</title>
+    <style>
+        :root {
+            --bg-color: #f0f2f5;
+            --card-bg: #ffffff;
+            --text-main: #1c1e21;
+            --text-secondary: #606770;
+            --accent-color: #0056b3;
+        }
+
+        body {
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .container {
+            background-color: var(--card-bg);
+            max-width: 900px;
+            width: 100%;
+            padding: 40px;
+            border-radius: 16px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+            text-align: center;
+        }
+
+        h1 {
+            color: var(--accent-color);
+            margin-bottom: 12px;
+            font-size: 2rem;
+        }
+
+        .description {
+            color: var(--text-secondary);
+            font-size: 1.1rem;
+            margin-bottom: 35px;
+            line-height: 1.5;
+        }
+
+        .chart-wrapper {
+            position: relative;
+            padding-bottom: 56.25%; /* 16:9 Aspect Ratio */
+            height: 0;
+            overflow: hidden;
+            border-radius: 12px;
+            background: #f8f9fa;
+            border: 1px solid #e1e4e8;
+        }
+
+        .chart-wrapper iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            border: 0;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>Sample OVH PBI Public chart</h1>
+        <p class="description">
+            This is a proof of concept for a PBI chart that is visible to the public and is currently hosted on a free hosting platform called Tinny.host.
+        </p>
+
+        <div class="chart-wrapper">
+            <!-- PASTE YOUR POWER BI EMBED LINK IN THE SRC BELOW -->
+            <iframe 
+                title="Power BI Chart Placeholder" 
+                src="https://app.powerbi.com/reportEmbed?reportId=c3e39538-6f98-4ab0-9452-61f2ff9ae117&autoAuth=true&ctid=52fb5057-5b8b-4ae8-9cf7-826e13cc6a0a" 
+                allowFullScreen="true">
+            </iframe>
+        </div>
+    </div>
+
+</body>
+</html>
